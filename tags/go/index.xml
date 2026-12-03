@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Go on EchoPing&#39;s Blog</title>
+    <link>https://echoping07.github.io/tags/go/</link>
+    <description>Recent content in Go on EchoPing&#39;s Blog</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Thu, 05 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://echoping07.github.io/tags/go/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>KeMao Life（科贸生活）：一份 Go 核心，三个原生端的校园生活助手</title>
+      <link>https://echoping07.github.io/projects/kemaolife/</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://echoping07.github.io/projects/kemaolife/</guid>
+      <description>围绕课表、宿舍电费与校园网认证三件事打造的非官方校园生活助手，共用一份 Go 核心，按平台特性裁出 CLI、Windows 原生主窗口 &#43; 托盘、Android Compose 三个原生端。</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>OpenWrt on EchoPing&#39;s Blog</title>
+    <link>https://echoping07.github.io/tags/openwrt/</link>
+    <description>Recent content in OpenWrt on EchoPing&#39;s Blog</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://echoping07.github.io/tags/openwrt/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>科贸校园网常见小问题与进阶玩法</title>
+      <link>https://echoping07.github.io/tutorials/26-12-01-campus-network-advanced/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://echoping07.github.io/tutorials/26-12-01-campus-network-advanced/</guid>
+      <description>整理校园网日常使用中的坑点（限广东科贸清远校区）</description>
+    </item>
+  </channel>
+</rss>
